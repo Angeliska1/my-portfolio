@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Angel's Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="bg-neutral-900 text-white font-sans">
+
+  <!-- Header / Hero Section -->
+  <header class="bg-neutral-900 min-h-screen pt-8 sm:pt-2 shrink-0">
+<nav class="flex flex-wrap items-center justify-between p-5 shadow overflow-x-hidden w-full shrink-0">
+  <h1 class="text-xl font-bold ml-4 text-cyan-500 shrink-0">ANGEL</h1>
+
+  <button class="md:hidden text-2xl" id="menu-toggle">
+      ☰
+    </button>
+
+  <ul class="flex gap-6 text-white opacity-50 shrink-0 hidden md:flex flex-col md:flex-row gap-4 text-lg" id="menu">
+    <li class="text-cyan-500 hover:text-cyan-500 cursor-pointer">Home</li>
+    <li class="hover:text-cyan-500 cursor-pointer"><a href="#services">Services</a></li>
+    <li class="hover:text-cyan-500 cursor-pointer"><a href="#about">About Me</a></li>
+    <li class="hover:text-cyan-500 cursor-pointer"><a href="#portfolio">Portfolio</a></li>
+    <li class="hover:text-cyan-500 cursor-pointer"><a href="#contact">Contact Me</a></li>
+  </ul>
+ 
+</nav>
+
+<div class="flex flex-col md:flex-row justify-between items-center p-8">
+  <div class="max-w-xl">
+    <p class="text-white opacity-50 text-lg">Hi I am</p>
+    <p class="text-cyan-500 text-2xl font-semibold">Angel Ikeji</p>
+    <h1 class="text-4xl mt-4">A Web Developer</h1>
+    <p class="mt-4">A professional web developer with strong skills in HTML,
+      CSS, JavaScript, Tailwind, Bootstrap, etc. I have been working in this field for almost 2 years
+      and all projects are completed successfully with 100% client satisfaction.
+    </p>
+    <div class="flex space-x-4 mt-6">
+      <a href="#contact"><button class="bg-cyan-500 text-white px-4 py-2 rounded hover:bg-cyan-600">Hire Me</button></a>
+      <button class="border border-white text-white px-4 py-2 rounded hover:bg-white hover:text-black transition">Download CV</button>
+    </div>
+  </div>
+  <div class="w-[350px] h-[350px] rounded-full overflow-hidden bg-white/70 flex items-center justify-center mt-8 md:mt-0">
+    <img src="image/angel image.jpg" alt="Profile pic" class="object-cover w-full h-auto" />
+  </div>
+</div>
+  </header>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 px-8 bg-neutral-800">
+  <h2 class="text-3xl text-center text-cyan-500 mb-10 font-bold">My Services</h2>
+  <div class="grid md:grid-cols-3 gap-8 text-center">
+  <div class="bg-neutral-700 p-6 rounded-xl">
+    <h3 class="text-xl font-semibold mb-4">Web Design</h3>
+    <p>I design professional, responsive and modern websites using HTML, CSS, Tailwind, and Bootstrap.</p>
+  </div>
+  <div class="bg-neutral-700 p-6 rounded-xl">
+    <h3 class="text-xl font-semibold mb-4">Frontend Development</h3>
+    <p>Using JavaScript and frameworks, I build interactive and efficient user interfaces.</p>
+  </div>
+  <div class="bg-neutral-700 p-6 rounded-xl">
+    <h3 class="text-xl font-semibold mb-4">Website Maintenance</h3>
+    <p>I help maintain, update, and improve existing websites for better performance.</p>
+  </div>
+</div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="py-20 px-8">
+  <h2 class="text-3xl text-center text-cyan-500 mb-10 font-bold">About Me</h2>
+  <div class="max-w-4xl mx-auto text-center">
+    <p>
+      I'm a passionate web developer based in Nigeria with nearly 2 years of hands-on experience. I love creating clean, efficient websites that deliver a great user experience. I'm always learning and excited about taking on new challenges!
+    </p>
+  </div>
+  </section>
+
+  <!--  My Works -->
+<!-- Project: Delicious Food Blog (Dark Styled) -->
+<section id="portfolio" class="bg-neutral-900 py-20 px-6">
+  <h2 class="text-3xl font-bold text-center text-cyan-500 mb-10">Featured Project</h2>
+
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-6">
+    <!-- Screenshot 1 -->
+    <div class="rounded-lg overflow-hidden shadow-lg border border-neutral-700">
+      <img src="image/work1.png" alt="Delicious Homepage Screenshot" class="w-full object-cover">
+    </div>
+
+    <!-- Screenshot 2 -->
+    <div class="rounded-lg overflow-hidden shadow-lg border border-neutral-700">
+      <img src="image/work2.png" alt="Delicious Recipe List Screenshot" class="w-full object-cover">
+    </div>
+  </div>
+
+  <!-- Description -->
+  <div class="text-center mt-10 max-w-3xl mx-auto">
+    <h3 class="text-2xl font-semibold text-white mb-3">Delicious Food Blog</h3>
+    <p class="text-gray-400 mb-6">
+      A clean and modern recipe website built using HTML, Tailwind CSS, and JavaScript. Includes a responsive layout, hero banners, recipe cards, and blog sections.
+    </p>
+    <!-- Optional: Add your real project link -->
+    <a href="#" target="_blank" class="inline-block bg-cyan-500 hover:bg-cyan-600 px-6 py-3 rounded text-white font-medium transition">
+      View Live Site
+    </a>
+  </div>
+</section>
+
+<section id="contact" class="bg-black text-white py-12 px-6 flex justify-center">
+  <div class="w-full max-w-5xl bg-gray-900 rounded-xl p-6 shadow-lg border border-gray-800 flex flex-col md:flex-row gap-6 items-start">
+    
+    <!-- Text side -->
+    <div class="flex-1">
+      <h2 class="text-3xl font-bold mb-2">Contact Me</h2>
+      <p class="text-sm text-gray-400 mb-4 max-w-md">
+        Want to say hi or ask a question? I’ll love to hear from you 💌
+      </p>
+      <a href="api-2.html" class="text-green-400 text-sm hover:underline">← Back to Home</a>
+    </div>
+
+    <!-- Form side -->
+    <form method="POST" class="flex-1 space-y-3">
+      <input type="text" name="name" placeholder="Your Name" required
+        class="w-full bg-black text-white border border-gray-700 px-3 py-2 text-sm rounded-md focus:outline-none focus:ring-1 focus:ring-green-400 placeholder-gray-500">
+
+      <input type="email" name="email" placeholder="Your Email" required
+        class="w-full bg-black text-white border border-gray-700 px-3 py-2 text-sm rounded-md focus:outline-none focus:ring-1 focus:ring-green-400 placeholder-gray-500">
+
+      <textarea name="message" rows="2" placeholder="Your Message" required
+        class="w-full bg-black text-white border border-gray-700 px-3 py-2 text-sm rounded-md resize-none focus:outline-none focus:ring-1 focus:ring-green-400 placeholder-gray-500"></textarea>
+
+      <button type="submit"
+        class="w-full bg-green-500 hover:bg-green-600 text-white text-sm py-2 rounded-md transition duration-200">
+        Send Message
+      </button>
+    </form>
+
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="bg-neutral-800 text-center py-6">
+    <p class="text-white opacity-50">&copy; 2025 Angel Ikeji. All rights reserved.</p>
+  </footer>
+<script src="main.js"></script>
+</body>
+</html>
